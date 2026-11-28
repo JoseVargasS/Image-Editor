@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+app/build/
+.kotlin/
+gradle-temp/
+gradle-*-bin.zip
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# SDK local (depende de la máquina)
+local.properties
+
+# Salidas
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# SO
+.DS_Store
+Thumbs.db

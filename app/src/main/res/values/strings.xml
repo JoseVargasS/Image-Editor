@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Image Editor</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="magic_eraser">Magic Eraser</string>
+    <string name="upscaler">Upscaler</string>
+    <string name="text_recognizer">Text Recognizer</string>
+    <string name="image_enhancer">Image Enhancer</string>
+    <string name="switch_to_dark_theme">Cambiar a tema oscuro</string>
+    <string name="switch_to_light_theme">Cambiar a tema claro</string>
+</resources>

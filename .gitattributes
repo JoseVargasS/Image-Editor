@@ -1,0 +1,15 @@
+# Scripts de shell siempre con LF (si no, fallan al clonar en Linux/macOS)
+gradlew    text eol=lf
+r          text eol=lf
+
+# Scripts de Windows con CRLF
+*.bat      text eol=crlf
+
+# Resto: autodetección
+* text=auto eol=lf
+
+# Binarios
+*.tflite   binary
+*.jar      binary
+*.png      binary
+*.jpg      binary
